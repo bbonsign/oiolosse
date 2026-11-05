@@ -40,19 +40,8 @@ end, "Update markdown-preview")
 vim.pack.add({ "https://github.com/iamcco/markdown-preview.nvim" })
 
 -- mo.nvim: browser preview via the `mo` CLI (save-based live-reload).
--- Local repo for now; switch `src` to
--- "https://github.com/bbonsign/mo.nvim" once pushed.
 vim.pack.add({ "https://github.com/bbonsign/mo.nvim" })
-require("mo").setup({})
-
--- mo.nvim: browser preview via the `mo` CLI (save-based live-reload).
--- Local repo for now; switch `src` to
--- "https://github.com/bbonsign/mo.nvim" once pushed.
-vim.pack.add({
-  {
-    src = "file:///var/home/bbonsign/code/bbonsign/mo.nvim.repo/default.git.jj",
-    name = "mo.nvim",
-    version = "main",
-  },
+require("mo").setup({
+  -- GUI-launched Neovim may not inherit the interactive shell's PATH.
+  bin = vim.fn.expand("~/.local/bin/mo"),
 })
-require("mo").setup({})

@@ -1,12 +1,14 @@
 local now_if_args = Config.now_if_args
 
 vim.pack.add({
+  "https://github.com/j-hui/fidget.nvim",
   "https://github.com/mason-org/mason.nvim",
   "https://github.com/neovim/nvim-lspconfig",
   -- NOTE: mason-lspconfig automatically enables servers installed via mason
   "https://github.com/mason-org/mason-lspconfig.nvim",
 })
 
+require("fidget").setup({})
 require("mason").setup()
 require("mason-lspconfig").setup()
 

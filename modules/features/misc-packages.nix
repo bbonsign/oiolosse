@@ -62,7 +62,7 @@
         pkgs.pinentry-gnome3
         pkgs.pnpm
         # pkgs.postgresql
-        pkgs.presenterm
+        # pkgs.presenterm
         pkgs.ripgrep
         pkgs.ruff
         pkgs.sioyek
@@ -75,11 +75,10 @@
         pkgs.systemctl-tui
         pkgs.tealdeer
         pkgs.television
-        pkgs.topiary # treesitter based formatter
         pkgs.trashy
         pkgs.tree
         pkgs.tree-sitter
-        pkgs.tuicr
+        # pkgs.tuicr
         pkgs.unzip
         pkgs.usbutils # lsusb
         pkgs.uv

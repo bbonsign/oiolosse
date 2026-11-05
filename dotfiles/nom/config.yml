@@ -37,6 +37,8 @@ feeds:
       name: Neovim
     - url: https://pydevtools.com/blog/index.xml
       name: PyDevTools
+    - url: https://devenv.sh/blog/rss.xml
+      name: devenv
 database: nom.db
 ordering: desc
 filtering:
