@@ -21,6 +21,18 @@ from the actual `[keybinds]` table in `~/.config/umbriel/keybinds.toml`, not
 submap transitions; `↩` marks a post-action reset. No independent dispatch or
 duplicated hint list is involved.
 
+Optional friendly labels live beside the binding file in `keybinds.labels.toml`
+(or `<binding-file-stem>.labels.toml` for a custom binding file). Its `[labels]`
+table maps exact binding keys to display text, for example
+`"submap[run],s" = "Slack"`. Umbriel rejects inline `label` fields, so this
+companion file is read only by the hint plugin. Missing files, absent labels,
+and non-string values keep the action-derived description. An explicit empty
+string hides the description but preserves its suffix, so a layer transition
+can show only `→ leader` rather than `submap reset → leader`. Surrounding
+whitespace is trimmed, including whitespace-only labels becoming empty.
+Labels do not change commands, transition colors, or reset/transition suffixes.
+Malformed label TOML shows the same binding-file error state as malformed bindings.
+
 Keys use the theme's primary accent; action descriptions use tertiary and
 entries into another submap use secondary (including post-action transitions).
 Previous-layer navigation is muted; a post-action reset keeps the action color.

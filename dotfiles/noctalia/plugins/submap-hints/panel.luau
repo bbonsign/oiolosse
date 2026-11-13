@@ -4,6 +4,9 @@ local model = noctalia.state.get(STATE) or {}
 local opened = false
 
 local function description(binding)
+  if type(binding.label) == "string" then
+    return binding.label
+  end
   local action = binding.action
   if action == "submap:reset" then
     if type(binding.after) == "string" and binding.after ~= "reset" and binding.key ~= "BackSpace" then
@@ -40,7 +43,10 @@ local function render()
     local suffix = ""
     if binding.after == "reset" then
       suffix = noctalia.tr("panel.reset")
-    elseif type(binding.after) == "string" and (binding.action ~= "submap:reset" or binding.key == "BackSpace") then
+    elseif
+      type(binding.after) == "string"
+      and (type(binding.label) == "string" or binding.action ~= "submap:reset" or binding.key == "BackSpace")
+    then
       suffix = noctalia.tr("panel.after", { submap = binding.after })
     end
     local entersSubmap = (string.sub(binding.action, 1, 7) == "submap:" and binding.action ~= "submap:reset")

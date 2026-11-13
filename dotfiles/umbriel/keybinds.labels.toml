@@ -1,0 +1,42 @@
+# Optional display labels for Noctalia's submap hints, not Umbriel actions.
+# Keys must exactly match the binding keys in keybinds.toml.
+[labels]
+"submap[leader],Space" = "App launcher"
+"submap[leader],BackSpace" = "Dismiss notifications"
+"submap[leader],Tab" = "Window switcher"
+"submap[leader],d" = "App launcher (Fuzzel)"
+"submap[leader],k" = "Start Kitty session"
+"submap[leader],Shift+r" = "Reload Noctalia"
+"submap[leader],t" = "Clock"
+
+"submap[colorpicker],c" = "Copy color (hex)"
+"submap[colorpicker],r" = "Copy color (RGB)"
+
+"submap[notifications],n" = "Notification center"
+"submap[notifications],c" = "Dismiss notifications"
+"submap[notifications],Shift+c" = "Clear notification history"
+
+"submap[run],b" = "System monitor (btop)"
+"submap[run],Shift+b" = "System monitor (bottom)"
+"submap[run],f" = "Files"
+"submap[run],k" = "Start Kitty session"
+"submap[run],p" = "Power profile"
+"submap[run],s" = "Slack"
+"submap[run],v" = "Vivaldi"
+
+# Hide the reset implementation detail; the panel still shows → destination.
+"submap[leader],b" = ""
+"submap[leader],c" = ""
+"submap[leader],n" = ""
+"submap[leader],r" = ""
+"submap[leader],s" = ""
+"submap[leader],w" = ""
+"submap[leader],Shift+w" = ""
+"submap[leader],0" = ""
+"submap[bar],BackSpace" = ""
+"submap[colorpicker],BackSpace" = ""
+"submap[notifications],BackSpace" = ""
+"submap[run],BackSpace" = ""
+"submap[windows],BackSpace" = ""
+"submap[workspaces],BackSpace" = ""
+"submap[power],BackSpace" = ""

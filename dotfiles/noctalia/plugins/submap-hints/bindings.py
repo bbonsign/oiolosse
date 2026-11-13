@@ -24,6 +24,13 @@ def snapshot(path, submap):
         bindings = tomllib.loads(content.decode("utf-8")).get("keybinds", {})
         if not isinstance(bindings, dict):
             raise TypeError("Expected a [keybinds] table")
+        labels_path = Path(path).expanduser().with_suffix(".labels.toml")
+        labels = {}
+        if labels_path.exists():
+            with labels_path.open("rb") as source:
+                labels = tomllib.load(source).get("labels", {})
+            if not isinstance(labels, dict):
+                raise TypeError("Expected a [labels] table")
         for chord, entry in bindings.items():
             match = re.fullmatch(r"submap\[([^\]]+)\],?(.+)", chord)
             layer, key = match.groups() if match else ("", chord.strip())
@@ -39,6 +46,9 @@ def snapshot(path, submap):
                 tokens[-1] = tokens[-1].lower()
             key = "+".join(tokens)
             row = {"key": key, "action": action}
+            label = labels.get(chord)
+            if isinstance(label, str):
+                row["label"] = label.strip()
             if isinstance(entry, dict) and isinstance(entry.get("submap"), str):
                 row["after"] = entry["submap"]
             model["bindings"].append(row)

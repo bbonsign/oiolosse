@@ -60,6 +60,50 @@ class BindingHintsTest(unittest.TestCase):
                 ],
             )
 
+    def test_optional_labels_preserve_actions_and_transitions(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "bindings.toml"
+            path.write_text("""[keybinds]
+"submap[run],BackSpace" = { action = "submap reset", submap = "leader" }
+"submap[run],f" = "spawn nautilus"
+"submap[run],s" = { action = "spawn vivaldi --app-id=slack", submap = "reset" }
+"submap[run],v" = "spawn vivaldi"
+"submap[run],x" = "window-close"
+"submap[other],s" = "spawn other"
+""")
+            original = self.read_snapshot(path, "run")
+            labels = path.with_suffix(".labels.toml")
+            labels.write_text("""[labels]
+"submap[run],BackSpace" = ""
+"submap[run],s" = "  Slack 💬  "
+"submap[run],v" = "   "
+"submap[run],x" = 42
+"submap[other],s" = "Other app"
+""")
+            expected = {
+                "submap": "run",
+                "bindings": [
+                    {
+                        "key": "BackSpace",
+                        "action": "submap reset",
+                        "label": "",
+                        "after": "leader",
+                    },
+                    {"key": "f", "action": "spawn nautilus"},
+                    {
+                        "key": "s",
+                        "action": "spawn vivaldi --app-id=slack",
+                        "label": "Slack 💬",
+                        "after": "reset",
+                    },
+                    {"key": "v", "action": "spawn vivaldi", "label": ""},
+                    {"key": "x", "action": "window-close"},
+                ],
+            }
+            self.assertEqual(self.read_snapshot(path, "run"), expected)
+            labels.unlink()
+            self.assertEqual(self.read_snapshot(path, "run"), original)
+
     def test_file_errors_are_distinct_from_empty_and_reset(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "bindings.toml"
