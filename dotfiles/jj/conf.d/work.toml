@@ -11,5 +11,5 @@ backends.ssh.program = "/usr/lib/opt/1Password/op-ssh-sign"
 backends.ssh.allowed-signers = "~/oiolosse/modules/features/vcs/allowed_signers"
 key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDusQHZwJ2pMj91kAQXLpbZmPSzSgL9xpKrcpjnq7l2v brian.bonsignore@mann-hummel.com"
 
-[git]
-sign-on-push = true
+[revsets]
+git-sign-on-push = "~signed() & mine()"
