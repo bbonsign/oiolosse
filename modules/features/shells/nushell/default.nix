@@ -5,6 +5,11 @@ _: {
       config = {
         programs.nushell = {
           enable = true;
+          # Keep the pre-26.11 behavior. `true` would source home.sessionVariables
+          # and home.sessionPath in env.nu, so nushell gets them even when it
+          # starts without inheriting them from a login shell. Caveat: Home
+          # Manager would then prepend a `source …` line to the generated env.nu.
+          loadSessionVariables = false;
           plugins = [
             pkgs.nushellPlugins.gstat
             pkgs.nushellPlugins.query
