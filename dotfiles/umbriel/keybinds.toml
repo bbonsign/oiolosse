@@ -203,6 +203,8 @@
 "submap[run],f" = { action = "spawn nautilus", submap = "reset" }
 "submap[run],k" = { action = "spawn $HOME/.local/bin/kitty-switch-fuzzel.nu", submap = "reset" }
 "submap[run],p" = { action = "spawn $HOME/.local/bin/power-profiles.nu", submap = "reset" }
+"submap[run],s" = { action = "spawn vivaldi --profile-directory=Default --app-id=hiibkplfjkckmmdmpiojdobionnfppbm", submap = "reset" }
+"submap[run],v" = { action = "spawn vivaldi", submap = "reset" }
 "submap[windows],BackSpace" = { action = "submap reset", submap = "leader" }
 "submap[windows],h" = { action = "window-focus-or-output-left", submap = "reset" }
 "submap[windows],j" = { action = "window-focus-or-workspace-down", submap = "reset" }
