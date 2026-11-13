@@ -14,6 +14,7 @@ M.remote_patterns = {
   { "^ssh://([^:/]+)(:%d+)/(.*)$",        "https://%1/%3" },
   { "^ssh://([^/]+)/(.*)$",               "https://%1/%2" },
   { "ssh%.dev%.azure%.com/v3/(.*)/(.*)$", "dev.azure.com/%1/_git/%2" },
+  { "^https://ssh%.bitbucket%.org([:/])", "https://bitbucket.org%1" },
   { "^https://%w*@(.*)",                  "https://%1" },
   { "^git@(.*)",                           "https://%1" },
   { ":%d+",                                "" },
