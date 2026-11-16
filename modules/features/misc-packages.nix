@@ -19,6 +19,7 @@
         pkgs.btop
         pkgs.bun
         pkgs.cargo
+        pkgs.devbox
         pkgs.dnsutils # `dig` + `nslookup`
         pkgs.duckdb
         pkgs.duf
