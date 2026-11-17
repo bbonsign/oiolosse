@@ -4,10 +4,29 @@ description = "List and switch AWS CLI profiles"
 requirements = ["aws", "nu"]
 
 [source]
-command = "aws configure list-profiles"
+# Read ~/.aws/config directly: one `aws configure get` per profile is slow.
+command = '''
+awk '
+  /^\[default\]/ { p = "default"; n++; name[n] = p; next }
+  /^\[profile / { p = $2; sub(/\]$/, "", p); n++; name[n] = p; next }
+  /^\[/ { p = ""; next }
+  p != "" && /^sso_account_id/ { sub(/^[^=]*= */, ""); acct[n] = $0 }
+  p != "" && /^sso_role_name/ { sub(/^[^=]*= */, ""); role[n] = $0 }
+  p != "" && /^region/ { sub(/^[^=]*= */, ""); region[n] = $0 }
+  END {
+    for (i = 1; i <= n; i++) {
+      if (length(name[i]) > w) w = length(name[i])
+      if (length(role[i]) > rw) rw = length(role[i])
+    }
+    for (i = 1; i <= n; i++)
+      printf "%-*s  %-12s  %-*s  %s\n", w, name[i], acct[i], rw, role[i], region[i]
+  }
+' "${AWS_CONFIG_FILE:-$HOME/.aws/config}"
+'''
+output = "{split: :0}"
 
 [preview]
-command = "aws configure list --profile '{}'"
+command = "aws configure list --profile '{split: :0}'"
 
 [ui.preview_panel]
 size = 40
