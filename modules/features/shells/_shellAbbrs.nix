@@ -121,6 +121,7 @@
   # open nvim with quick-fix from rg search
   eqf = "nvim --cmd 'copen' -q <(rg --column --line-number --no-heading)";
   rmimages = "docker rmi (docker images -q -f dangling=true)";
+  tf = "terraform";
   tp = "trash put";
   # weather = "curl wttr.in";
   wlc = "wl-copy";
