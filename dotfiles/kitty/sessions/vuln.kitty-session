@@ -1,0 +1,14 @@
+os_window_title mh-vuln
+
+# Set the working directory for windows in the current tab
+cd ~/mh/vulnerability-remediation
+title vulnerability
+launch --title "vulnerability"
+
+new_tab i2m-domains
+cd ~/mh/mh-common/i2m-domains.repo/default.git.jj
+launch --title "i2m-domains"
+
+launch kitten @ focus-tab --match 'title:vulnerability and session:.'
+
+# vim:ft=sh
