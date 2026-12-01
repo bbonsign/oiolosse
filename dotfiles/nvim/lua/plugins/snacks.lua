@@ -42,6 +42,14 @@ snacks.setup({
     trash = true,
   },
   notifier = { enabled = true },
+  gitbrowse = {
+    -- Bitbucket ssh remotes now use the ssh. subdomain (git@ssh.bitbucket.org:...),
+    -- which the default patterns turn into https://ssh.bitbucket.org/...
+    -- Appended via `config` because a remote_patterns list would replace the defaults.
+    config = function(opts)
+      table.insert(opts.remote_patterns, { "^https://ssh%.bitbucket%.org/", "https://bitbucket.org/" })
+    end,
+  },
   dashboard = {
     enabled = true,
     sections = {
