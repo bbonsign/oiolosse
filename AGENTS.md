@@ -11,7 +11,8 @@ to its replacement with a NixOS workstation.
 
 ## Layout
 
-- `flake.nix` defines inputs and imports the module tree from `modules/`.
+- `flake.nix` imports the module tree from `modules/`; its inputs are pinned
+  with tack in `.tack/pins.toml` and locked in `.tack/pins.lock.json`.
 - `modules/hosts/` contains host configuration; `modules/homes/` assembles Home
   Manager configuration; reusable configuration belongs in `modules/features/`.
 - `dotfiles/` contains application configuration and scripts, linked by
@@ -27,4 +28,5 @@ to its replacement with a NixOS workstation.
 - Validate Nix changes with `mise run check_flake` (`nix flake check`).
 - Do not run activation commands (`mise run switch` or `mise run hm`) unless
   explicitly requested; they modify the live system or home environment.
-- Do not update `flake.lock` unless dependency updates are part of the task.
+- Do not run `tack update` or change `.tack/pins.lock.json` unless dependency
+  updates are part of the task.
