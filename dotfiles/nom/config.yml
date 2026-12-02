@@ -39,6 +39,8 @@ feeds:
       name: PyDevTools
     - url: https://devenv.sh/blog/rss.xml
       name: devenv
+    - url: https://astral.sh/blog/rss.xml
+      name: Astral
 database: nom.db
 ordering: desc
 filtering:

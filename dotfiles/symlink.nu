@@ -95,6 +95,7 @@ let config_paths = [
   "swaylock"
   "swaync"
   "television"
+  "ty"
   # "tridactyl"
   "umbriel"
   "vicinae"

@@ -74,7 +74,7 @@
         # pkgs.ssm-session-manager-plugin # For aws cli
         pkgs.stylua
         pkgs.systemctl-tui
-        pkgs.tack # flake input pinning for this repo
+        self.packages.x86_64-linux.tack # flake input pinning for this repo
         pkgs.tealdeer
         pkgs.television
         pkgs.trashy
