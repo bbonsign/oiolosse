@@ -83,6 +83,7 @@
 
 # Window state and layout
 "Mod+A" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+A" = { action = "overview-toggle spread", repeat = false }
 "Mod+Shift+T" = { action = "column-toggle-tabbed", repeat = false }
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
