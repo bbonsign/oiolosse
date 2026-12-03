@@ -81,7 +81,8 @@ local function render()
     end
     table.insert(columns, ui.column({ key = tostring(column), flexGrow = 1, gap = 10 }, children))
   end
-  panel.render(ui.column({ gap = 16, flexGrow = 1 }, {
+  -- Keep the hints readable over glass without changing other Noctalia panels.
+  panel.render(ui.column({ gap = 16, flexGrow = 1, fill = "surface/0.85", radius = 6, padding = 4 }, {
     ui.label({ text = noctalia.tr("panel.title", { submap = model.submap }), fontSize = 18, fontWeight = "bold" }),
     ui.scroll({ flexGrow = 1, align = "stretch" }, {
       ui.row({ gap = 24, align = "start" }, columns),
