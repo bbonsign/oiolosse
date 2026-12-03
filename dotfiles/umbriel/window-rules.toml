@@ -22,6 +22,10 @@ blur = true
 blur_optimized = false
 
 [[window_rule]]
+match.app_id = "kitty"
+default_workspace = "term"
+
+[[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
 default_floating = true
 default_floating_size_px = { width = 1020, height = 900 }

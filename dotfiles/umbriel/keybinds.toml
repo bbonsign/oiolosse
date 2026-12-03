@@ -57,7 +57,8 @@
 "Mod+Ctrl+L" = "output-focus-right"
 "Mod+P" = "window-focus-previous"
 "Mod+U" = "workspace-next"
-"Mod+I" = "workspace-previous"
+"Mod+I" = "workspace-focus-last"
+"Mod+Ctrl+6" = "workspace-focus-last"
 "Mod+Page_Down" = "workspace-next"
 "Mod+Page_Up" = "workspace-previous"
 "Mod+Y" = "output-focus-left"
@@ -104,10 +105,10 @@
 "Mod+Shift+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
 
 # Workspaces
-"Mod+1" = "workspace-switch --name term"
-"Mod+2" = "workspace-switch --name web"
-"Mod+3" = "workspace-switch --name chat"
-"Mod+4" = "workspace-switch --name email"
+"Mod+1" = "workspace-switch term"
+"Mod+2" = "workspace-switch web"
+"Mod+3" = "workspace-switch chat"
+"Mod+4" = "workspace-switch email"
 "Mod+5" = "workspace-switch 5"
 "Mod+6" = "workspace-switch 6"
 "Mod+7" = "workspace-switch 7"
