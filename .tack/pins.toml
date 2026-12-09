@@ -69,10 +69,17 @@ url = "github:nix-community/home-manager"
 url = "github:vic/import-tree"
 
 [inputs.jjui]
-url = "github:bbonsign/jjui"
+url = "github:bbonsign/jjui/tracer"
 
 [inputs.neovim-nightly-overlay]
 url = "github:nix-community/neovim-nightly-overlay"
+# build the overlay's neovim from the latest release instead of master
+follows = { neovim-src = "neovim-src" }
+
+[inputs.neovim-src]
+url = "github:neovim/neovim"
+type = "fetch"
+tag = "v{version}"
 
 [inputs.nix-index-database]
 url = "github:nix-community/nix-index-database"
@@ -86,7 +93,9 @@ url = "github:noctalia-dev/noctalia/cachix"
 exclude_follow = ["nixpkgs"]
 
 [inputs.umbriel]
-url = "github:noctalia-dev/umbriel"
+url = "github:noctalia-dev/umbriel/cachix"
+# keep umbriel's own nixpkgs so its builds hit noctalia.cachix.org
+exclude_follow = ["nixpkgs"]
 
 [inputs.wrappers]
 url = "github:BirdeeHub/nix-wrapper-modules"
