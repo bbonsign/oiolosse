@@ -139,6 +139,20 @@ if(commit.root(),
 '''
 
 [colors]
+# Tokyo Night palette for jj 0.48+ graph lines and nodes.
+"graph line0" = "#7aa2f7"
+"graph line1" = "#73daca"
+"graph line2" = "#bb9af7"
+"graph line3" = "#9ece6a"
+"graph line4" = "#ff9e64"
+"graph line5" = "#f7768e"
+"graph line6" = "#7dcfff"
+"graph line7" = "#e0af68"
+"graph line8" = "#2ac3de"
+"graph line9" = "#c0caf5"
+"graph line10" = "#db4b4b"
+"graph line11" = "#a9b1d6"
+
 # Highlight hunks with background
 "diff removed token" = { bg = "#221111", underline = false }
 "diff added token" = { bg = "#002200", underline = false }
