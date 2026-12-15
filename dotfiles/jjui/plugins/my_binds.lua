@@ -28,7 +28,7 @@ local my_binds = {
   },
   {
     key = "ctrl+k",
-    action = "revisions.jump_to_children",
+    action = "revisions.jump_to_child",
     scope = "revisions",
     desc = "jump to children",
   },

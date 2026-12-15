@@ -77,7 +77,7 @@ Use `key = "__none__"` to unbind a default keybinding.
 
 - **Commands**: `jj(...)` (sync), `jj_async(...)` (fire-and-forget), `jj_interactive(...)` (terminal)
 - **UI**: `flash()`, `choose()`, `input()`, `exec_shell()`
-- **Context**: `context.change_id()`, `context.commit_id()`, `context.file()`, `context.checked_commit_ids()`, etc.
+- **Context**: `context.change_id()`, `context.commit_id()`, `context.file()`, `context.checked_objects()`, etc.
 - **Revisions**: `revisions.current()`, `revisions.checked()`, `revisions.refresh()`, `revisions.navigate()`
 - **Revset**: `revset.set()`, `revset.reset()`, `revset.current()`, `revset.default()`
 - **Wait**: `wait_close()` (yields until sub-view closes), `wait_refresh()` (yields until refresh)

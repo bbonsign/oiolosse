@@ -1,8 +1,10 @@
+local helpers = require("plugins.helpers")
+
 ---@type ActionDef
 return {
   name = "tuicr",
   fn = function()
-    local revisions = context.checked_commit_ids()
+    local revisions = helpers.checked_commit_ids()
     if not revisions or #revisions == 0 then
       local commit_id = context.commit_id()
       if not commit_id then

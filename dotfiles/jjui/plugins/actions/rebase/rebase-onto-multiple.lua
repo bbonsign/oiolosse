@@ -1,8 +1,10 @@
+local helpers = require("plugins.helpers")
+
 return {
   name = "rebase-onto-multiple",
   fn = function()
     local change_id = context.change_id()
-    local checked = context.checked_commit_ids()
+    local checked = helpers.checked_commit_ids()
     if not change_id or not checked or #checked == 0 then
       flash("Select a revision and check targets")
       return

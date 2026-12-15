@@ -140,9 +140,33 @@ function M.is_megamerge_change_id(change_id)
   return matched_change_id ~= nil and matched_change_id ~= ""
 end
 
+---Returns the commit IDs of the checked revisions, in the order they were checked.
+---@return string[] commit_ids
+function M.checked_commit_ids()
+  local ids = {}
+  for _, obj in ipairs(context.checked_objects()) do
+    if obj.kind == "revision" and obj.commit_id then
+      table.insert(ids, obj.commit_id)
+    end
+  end
+  return ids
+end
+
+---Returns the paths of the checked files, in the order they were checked.
+---@return string[] paths
+function M.checked_files()
+  local paths = {}
+  for _, obj in ipairs(context.checked_objects()) do
+    if obj.kind == "file" then
+      table.insert(paths, obj.value)
+    end
+  end
+  return paths
+end
+
 ---Create a megamerge from the checked revisions.
 function M.create_megamerge()
-  local checked = context.checked_commit_ids()
+  local checked = M.checked_commit_ids()
   if not checked or #checked == 0 then
     flash("Check revisions to merge")
     return
@@ -201,14 +225,14 @@ end
 
 ---Return checked change_ids (or commit_ids) excluding the megamerge itself.
 ---@param megamerge string The megamerge change_id to exclude
----@param use_commit_ids? boolean If true, use checked_commit_ids instead of checked_change_ids
+---@param use_commit_ids? boolean If true, use checked commit IDs instead of change IDs
 ---@return string[]|nil targets Filtered list, or nil if empty
 function M.checked_targets_excluding(megamerge, use_commit_ids)
   local checked
   if use_commit_ids then
-    checked = context.checked_commit_ids()
+    checked = M.checked_commit_ids()
   else
-    checked = context.checked_change_ids()
+    checked = revisions.checked()
   end
   local targets = {}
   for _, cid in ipairs(checked or {}) do

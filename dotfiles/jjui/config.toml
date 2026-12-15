@@ -1,9 +1,5 @@
-limit = 0
-
-[bookmark]
-interactive_bookmark_pane = true
-
 [revisions]
+limit = 0
 template = 'custom_log_oneline'
 # revset = "builtin_log_reduced()"
 log_batch_size = 500
@@ -13,22 +9,6 @@ log_batch_size = 500
 mode = "fuzzy" # Accepted values: "off" (default), "regex", "fuzzy".
 
 [preview]
-revision_command = [
-  "util",
-  "exec",
-  "--",
-  "bash",
-  "-c",
-  """jj show --summary --color always --git -r $change_id | delta --side-by-side --width $preview_width""",
-]
-file_command = [
-  "util",
-  "exec",
-  "--",
-  "bash",
-  "-c",
-  """jj diff --color always --git -r $change_id '$file' | delta --side-by-side --width $preview_width""",
-]
 # Relies on custom build of jjui
 diff_range_command = [
   "util",
@@ -49,8 +29,28 @@ diff_range_command = [
 # ]
 show_at_start = false
 position = "bottom"
-width_percentage = 50.0
-width_increment_percentage = 5.0
+size = 50.0
+size_step = 5.0
+
+[preview.object.revision]
+command = [
+  "util",
+  "exec",
+  "--",
+  "bash",
+  "-c",
+  """jj show --summary --color always --git -r $object.change_id | delta --side-by-side --width $preview_width""",
+]
+
+[preview.object.file]
+command = [
+  "util",
+  "exec",
+  "--",
+  "bash",
+  "-c",
+  """jj diff --color always --git -r $object.change_id '$object.value' | delta --side-by-side --width $preview_width""",
+]
 
 [oplog]
 limit = 200

@@ -2,7 +2,7 @@
 return {
   name = "copy-changeid-range",
   fn = function()
-    local checked = context.checked_change_ids()
+    local checked = revisions.checked()
     if not checked or #checked ~= 2 then
       flash("Select exactly two changes")
       return

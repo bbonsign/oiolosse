@@ -1,7 +1,9 @@
+local helpers = require("plugins.helpers")
+
 return {
   name = "copy-filepath",
   fn = function()
-    local checked_files = context.checked_files()
+    local checked_files = helpers.checked_files()
     if checked_files and #checked_files > 0 then
       local file_names = table.concat(checked_files, " ")
       copy_to_clipboard(file_names)
