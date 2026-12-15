@@ -99,12 +99,9 @@
         )
 
         # When `home-manager.useGlobalPkgs = true`, HM cannot set
-        # `nixpkgs.{overlays,config}` itself, so configure them here at
-        # the NixOS level instead.
+        # `nixpkgs.config` itself, so configure it here at the NixOS level
+        # instead.
         {
-          nixpkgs.overlays = [
-            inputs.neovim-nightly-overlay.overlays.default
-          ];
           nixpkgs.config = {
             allowUnfree = true;
             allowUnfreePredicate = _pkg: true;

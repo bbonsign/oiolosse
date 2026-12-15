@@ -1,5 +1,4 @@
-{ inputs, ... }:
-{
+_: {
   flake.homeModules.neovim =
     { pkgs, ... }:
     {
@@ -20,12 +19,4 @@
         };
       };
     };
-
-  flake.nixosModules.neovim = { pkgs, ... }: {
-    config = {
-      nixpkgs.overlays = [
-        inputs.neovim-nightly-overlay.overlays.default
-      ];
-    };
-  };
 }
