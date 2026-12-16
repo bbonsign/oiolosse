@@ -30,7 +30,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "csvview.nvim": {
-      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
+      "rev": "f61cdcd2053f23df2620cc4f2c6b15bcd19725fa",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "fidget.nvim": {
@@ -71,16 +71,12 @@
       "src": "https://github.com/timantipov/md-table-tidy.nvim"
     },
     "mini.nvim": {
-      "rev": "5de9ae29a88d8ef668b70752aefa31af37dbc281",
+      "rev": "e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mo.nvim": {
       "rev": "6de377a22805367fb55618a890eb63ada1a3374b",
       "src": "https://github.com/bbonsign/mo.nvim"
-    },
-    "multicursor.nvim": {
-      "rev": "c574bfc1f7e63dfea3e64b8453c9f7c660127238",
-      "src": "https://github.com/jake-stewart/multicursor.nvim"
     },
     "none-ls.nvim": {
       "rev": "838f6f9df491bf0d3e5afc91866a052ed5d6e680",
@@ -91,7 +87,7 @@
       "src": "https://github.com/NvChad/nvim-colorizer.lua"
     },
     "nvim-lspconfig": {
-      "rev": "6e6b6d1c762fb8c1ea0af1029c87103e65141922",
+      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-spider": {
@@ -99,7 +95,7 @@
       "src": "https://github.com/chrisgrieser/nvim-spider"
     },
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "244098827df59251e359d0486a7b641532544aa2",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -107,7 +103,7 @@
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
     },
     "nvim-web-devicons": {
-      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
+      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oil.nvim": {
@@ -134,12 +130,8 @@
       "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
       "src": "https://github.com/folke/snacks.nvim"
     },
-    "sonarqube.nvim": {
-      "rev": "a2fadbe7820826b6a5527e6b57f4c3eca15bb263",
-      "src": "https://github.com/iamkarasik/sonarqube.nvim"
-    },
     "tokyonight.nvim": {
-      "rev": "d22bc9dfa46761758f9e6a92cec6b490a78f49f8",
+      "rev": "590951094a8f0b422b17c45788500fd719de86aa",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
     "treesj": {
@@ -153,10 +145,6 @@
     "undotree": {
       "rev": "6fa6b57cda8459e1e4b2ca34df702f55242f4e4d",
       "src": "https://github.com/mbbill/undotree"
-    },
-    "vim-kitty": {
-      "rev": "cd72f2d9cfee8d6aba5a180a5ac3ca265b5d3a46",
-      "src": "https://github.com/fladson/vim-kitty"
     },
     "vim-kitty-navigator": {
       "rev": "c40c7d6181fa44fade771980952c60c1d89c28ea",

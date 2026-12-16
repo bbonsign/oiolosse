@@ -23,9 +23,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
-    "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
-    "lastModified": 1797319809,
+    "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+    "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
+    "lastModified": 1797631142,
     "public": true
   },
   "import-tree": {
@@ -41,9 +41,9 @@
     "type": "github",
     "owner": "bbonsign",
     "repo": "jjui",
-    "rev": "970a4694331e5f3f8e3af2cc35b2e8aa8cbb33d6",
-    "narHash": "sha256-4kxc4YKDw9oz+gx+v6YLjAMNyCSPa+ObkrCpFzD65xA=",
-    "lastModified": 1797314578,
+    "rev": "364e95f39b74c9c491f6876e66793069ab01b868",
+    "narHash": "sha256-progVDIKfe/kLSHl4Ftay2dys9vqeeHDaiuaj+Fdbxc=",
+    "lastModified": 1797371347,
     "public": true
   },
   "nix-index-database": {
@@ -59,27 +59,27 @@
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
-    "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
-    "lastModified": 1797189117,
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+    "lastModified": 1797460341,
     "public": true
   },
   "noctalia": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "ff89abd23aac80dfcfb2526b8741d066259fb17e",
-    "narHash": "sha256-NZYIlTZcO6xKtGzzVaUQIg4oS7UyZ+aA7Yf1aXy9p50=",
-    "lastModified": 1797266745,
+    "rev": "e344d7085809530770e0abfa2e141aea895b93b5",
+    "narHash": "sha256-oPOGxOuKW+jJMALXB/s5xCWWkT0cmkv8e6EsuaCPOy4=",
+    "lastModified": 1797666277,
     "public": true
   },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "90409ba189f2c3087de985cae9fa3789e847a653",
-    "narHash": "sha256-XK+6GRLM3sl+DybKsIOgEyOu0WcwvjWYomNduTrh6pk=",
-    "lastModified": 1797345909,
+    "rev": "34c6ef0820ada24ad8127f545ea5168ee01b6edc",
+    "narHash": "sha256-iwVl9jsUHIQ7RFp/deSTU2+AgXMnyVQxh1Neuwxr0Cs=",
+    "lastModified": 1797657526,
     "public": true
   },
   "wrappers": {
