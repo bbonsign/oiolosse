@@ -1,0 +1,8 @@
+# Type checking for the Python kittens and tab_bar.py in this directory, see
+# "Editor support" in WHICH_KEY.md. kitty's Python modules come from the Nix
+# kitty package, which has no .pyi for its fast_data_types C extension, so
+# typings/ holds a partial stub for it taken from kitty 0.51.1. kitty 1.0
+# installs its own .pyi files: once Nix ships it, delete typings/.
+[environment]
+python-version = "3.12"
+extra-paths = ["typings", "~/.nix-profile/lib/kitty"]

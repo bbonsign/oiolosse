@@ -1,0 +1,4 @@
+# See ty.toml. Pyrefly neither expands ~ nor merges partial stub packages, so it
+# gets the absolute Nix path and resolves fast_data_types from the .so.
+search-path = ["/var/home/bbonsign/.nix-profile/lib/kitty"]
+python-version = "3.12"

@@ -1,0 +1,57 @@
+# Friendly labels for the which_key.py popup. Keys are key sequences as
+# written in kitty.conf; values replace the action text shown for them, or
+# name a group of keys. Bindings without a label show their action.
+# Changes show the next time the popup opens.
+
+[labels]
+"ctrl+space>ctrl+space" = "send ctrl+space to all"
+"ctrl+space>backspace" = "kitty shell"
+"ctrl+space>enter" = "new window here"
+"ctrl+space>ctrl+enter" = "new window here"
+"ctrl+space>b" = "btop"
+"ctrl+space>v" = "vsplit here"
+"ctrl+space>-" = "hsplit here"
+"ctrl+space>|" = "hsplit here"
+"ctrl+space>:" = "command palette"
+"ctrl+space>shift+r" = "reload config"
+"ctrl+space>ctrl+r" = "reload config"
+
+"ctrl+space>g" = "git"
+"ctrl+space>g>b" = "lazygit branch"
+"ctrl+space>g>g" = "jjui (overlay)"
+"ctrl+space>g>j" = "jjui (overlay)"
+"ctrl+space>g>l" = "lazygit log"
+"ctrl+space>g>s" = "lazygit status"
+"ctrl+space>g>t" = "lazygit stash"
+"ctrl+space>g>shift+j" = "jjui (tab)"
+"ctrl+space>shift+g" = "git (tab)"
+"ctrl+space>shift+g>shift+j" = "jjui (tab)"
+
+"ctrl+space>/" = "hints"
+"ctrl+space>/>/" = "path"
+"ctrl+space>/>f" = "path"
+"ctrl+space>/>h" = "hash"
+"ctrl+space>/>l" = "line"
+"ctrl+space>/>n" = "file:line in nvim"
+"ctrl+space>/>o" = "path"
+"ctrl+space>/>u" = "url"
+"ctrl+space>/>w" = "word"
+
+"ctrl+space>m" = "markers"
+
+"ctrl+space>s" = "sessions"
+"ctrl+space>s>a" = "aarec"
+"ctrl+space>s>c" = "conf"
+"ctrl+space>s>o" = "previous session"
+"ctrl+space>s>s" = "switch (running)"
+"ctrl+space>s>shift+s" = "switch (all)"
+"ctrl+space>s>w" = "save session"
+"ctrl+space>s>/" = "pick session"
+"ctrl+space>shift+s" = "sessions (all)"
+"ctrl+space>shift+s>shift+s" = "switch (all)"
+
+"ctrl+space>space" = "layouts"
+"ctrl+space>t" = "tabs"
+"ctrl+space>w" = "windows"
+"ctrl+space>w>t" = "move window to tab"
+"ctrl+space>ctrl+w" = "windows"
