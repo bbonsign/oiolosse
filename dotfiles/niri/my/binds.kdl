@@ -17,7 +17,7 @@ binds {
   Mod+T { spawn-sh "xdg-terminal-exec --app-id=time-tui.desktop -- $HOME/.local/bin/time-tui"; }
   // Mod+T { spawn-sh "notify-send hello && exec alacritty"; }
   // Mod+Return { spawn "kitty"; }
-  Mod+Return { spawn-sh "$HOME/.local/kitty.app/bin/kitty --single-instance || kitty --single-instance"; }
+  Mod+Return { spawn-sh "kitty --single-instance"; }
   Mod+Ctrl+D { spawn "fuzzel" "--show-actions" "--lines" "20" "--width" "80"; }
   Mod+D { spawn-sh "vicinae vicinae://toggle"; }
   // Match the TUI's desktop entry, rather than the terminal's icon.
@@ -37,8 +37,8 @@ binds {
   // Mod+Period hotkey-overlay-title="Window Picker"{ spawn "~/.local/bin/niri-choose-window.nu"; }
   Mod+Minus hotkey-overlay-title="Scratch Term" { spawn "~/.local/bin/niri-scratch.nu"; }
   // the kitty quick-access-terminal only can be shown on one output monitor at the moment
-  // Mod+Minus hotkey-overlay-title="Scratch Term" { spawn-sh "/var/home/bbonsign/.local/kitty.app/bin/kitten quick-access-terminal -o lines=40 -o tab_bar_style=hidden"; }
-  // Mod+Equal  { spawn-sh "/var/home/bbonsign/.local/kitty.app/bin/kitten panel --listen-on=--layer overlay --margin-left 200 --margin-right 200 --margin-bottom 200 --margin-top 200 --edge center --override tab_bar_style=hidden -o background_opacity=.95 btm"; }
+  // Mod+Minus hotkey-overlay-title="Scratch Term" { spawn-sh "kitten quick-access-terminal -o lines=40 -o tab_bar_style=hidden"; }
+  // Mod+Equal  { spawn-sh "kitten panel --listen-on=--layer overlay --margin-left 200 --margin-right 200 --margin-bottom 200 --margin-top 200 --edge center --override tab_bar_style=hidden -o background_opacity=.95 btm"; }
 
   Mod+Shift+Q { close-window; }
 

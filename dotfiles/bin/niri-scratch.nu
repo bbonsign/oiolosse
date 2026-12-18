@@ -33,5 +33,5 @@ def _do [title: string, command: string] {
 
 (_do 
   "kitty-scratch" 
-  "~/.local/bin/kitty --app-id kitty-scratch --title kitty-scratch --override background_opacity=0.9 --session ~/.config/kitty/sessions/scratch.kitty-session"
+  "kitty --app-id kitty-scratch --title kitty-scratch --override background_opacity=0.9 --session ~/.config/kitty/sessions/scratch.kitty-session"
 )

@@ -7,7 +7,7 @@
 [keybinds]
 
 # Applications and shell
-"Mod+Return" = { action = "spawn $HOME/.local/kitty.app/bin/kitty --single-instance || kitty --single-instance", repeat = false }
+"Mod+Return" = { action = "spawn kitty --single-instance", repeat = false }
 "Mod+T" = { action = "spawn xdg-terminal-exec --app-id=time-tui.desktop -- $HOME/.local/bin/time-tui", repeat = false }
 "Mod+Ctrl+D" = { action = "spawn fuzzel --show-actions --lines 20 --width 80", repeat = false }
 "Mod+D" = { action = "spawn vicinae vicinae://toggle", repeat = false }
@@ -17,7 +17,7 @@
 "Mod+R" = { action = "spawn vicinae vicinae://launch/clipboard/history", repeat = false }
 # "Mod+Alt+L" = { action = "spawn hyprlock", repeat = false }
 "Mod+Space" = { action = "submap leader", repeat = false }
-"Mod+Ctrl+Slash" = { action = "spawn $HOME/.local/kitty.app/bin/kitty --class umbriel-actions -e $HOME/.local/bin/umbriel-msg || kitty --class umbriel-actions -e $HOME/.local/bin/umbriel-msg", repeat = false }
+"Mod+Ctrl+Slash" = { action = "spawn kitty --class umbriel-actions -e $HOME/.local/bin/umbriel-msg", repeat = false }
 "Mod+Tab" = { action = "spawn noctalia msg window-switcher", repeat = false }
 "Mod+Period" = { action = "spawn vicinae vicinae://launch/wm/switch-windows", repeat = false }
 "Mod+Comma" = { action = "spawn vicinae vicinae://launch/wm/switch-windows", repeat = false }

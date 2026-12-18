@@ -18,7 +18,6 @@ local function description(binding)
   elseif string.sub(action, 1, 6) == "spawn:" then
     local command = string.sub(action, 7)
     command = string.gsub(command, "^noctalia msg ", "")
-    command = string.gsub(command, "^%$HOME/%.local/kitty%.app/bin/kitty", "kitty")
     command = string.gsub(command, "^%$HOME/%.local/bin/", "")
     return command
   end

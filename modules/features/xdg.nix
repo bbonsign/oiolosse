@@ -52,7 +52,7 @@ _: {
           [filechooser]
           cmd=${pkgs.xdg-desktop-portal-termfilechooser}/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh
           default_dir=$HOME
-          env=TERMCMD='/var/home/bbonsign/.local/bin/kitty --title "termfilechooser"'
+          env=TERMCMD='kitty --title "termfilechooser"'
           open_mode=suggested
           save_mode=last
         '';

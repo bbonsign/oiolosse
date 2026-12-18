@@ -1,6 +1,6 @@
 { self, ... }:
 {
-  flake.homeModules.misc-packages = { pkgs, ... }: {
+  flake.homeModules.misc-packages = { config, pkgs, ... }: {
     config = {
       # Packages that should be installed to the user profile.
       home.packages = [
@@ -42,7 +42,16 @@
         pkgs.jq
         # pkgs.just
         pkgs.killall
-        pkgs.kitty
+        # kitty nightly from kitty's own installer, so plain `kitty` means the
+        # nightly in every PATH. Swap back to pkgs.kitty once nixpkgs catches up.
+        # lib/kitty keeps the Nix kitty's Python modules for dotfiles/kitty/ty.toml
+        # and pyrefly.toml, since the nightly bundles its Python into the binary.
+        (pkgs.runCommand "kitty-nightly-link" { } ''
+          mkdir -p $out/bin $out/lib
+          ln -s ${config.home.homeDirectory}/.local/kitty.app/bin/kitty $out/bin/kitty
+          ln -s ${config.home.homeDirectory}/.local/kitty.app/bin/kitten $out/bin/kitten
+          ln -s ${pkgs.kitty}/lib/kitty $out/lib/kitty
+        '')
         # pkgs.litecli
         pkgs.lua-language-server
         pkgs.luarocks

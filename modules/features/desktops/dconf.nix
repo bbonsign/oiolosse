@@ -154,7 +154,7 @@ _: {
 
           "org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0" = {
             binding = "<Super>Return";
-            command = "/var/home/bbonsign/.local/bin/kitty";
+            command = "kitty";
             name = "terminal";
           };
 
@@ -175,7 +175,7 @@ _: {
           };
 
           "org/gnome/shell/extensions/Logo-menu" = {
-            menu-button-terminal = "/var/home/bbonsign/.local/bin/kitty";
+            menu-button-terminal = "kitty";
           };
 
           "org/gnome/shell/keybindings" = {
